@@ -1,5 +1,7 @@
 # Blocks
 
+![Every machine has its own silhouette](https://raw.githubusercontent.com/Neil2222/rebirth/master/docs/screenshots/machines.jpg)
+
 Costs are in ingots, for building by hand or printing at a fabricator. Building by bot costs 2.5× as much
 (less with the *Bot craftsmanship* upgrade). The categories match the Forge; the design kinds in brackets are
 where the parts are shown by default.

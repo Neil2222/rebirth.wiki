@@ -14,6 +14,8 @@ does.
 
 ## The Forge (B)
 
+![The Forge: a ship built from shaped blocks](https://raw.githubusercontent.com/Neil2222/rebirth/master/docs/screenshots/forge.jpg)
+
 The Forge is a hangar for designing without cost:
 
 - Choose what you design: **Ship**, **Station**, **Body** (your own robot) or **Bot** (a worker for the Nexus).

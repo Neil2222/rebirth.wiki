@@ -1,5 +1,7 @@
 # Power
 
+![A Solar Park cabled to Home](https://raw.githubusercontent.com/Neil2222/rebirth/master/docs/screenshots/hud.jpg)
+
 Inside one station, power reaches every block without wiring. **Power Pylons** join stations together into one
 network, so a single power plant can feed all your sites.
 
@@ -18,6 +20,8 @@ what is left over, and every station gets the same share of what it asked for. I
 "Cabled to N other stations" with what the whole network makes, uses and has stored.
 
 ## Power plants
+
+![A Stone Plant: a drill, storage, two burners and a pylon](https://raw.githubusercontent.com/Neil2222/rebirth/master/docs/screenshots/power.jpg)
 
 | Plant | Makes | Needs |
 |---|---|---|
