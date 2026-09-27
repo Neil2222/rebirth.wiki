@@ -22,6 +22,7 @@ use, the two actions swap. Hints in the game always show your own keys.
 | Remove block | RMB |
 | Turn block | R |
 | Tip block | T |
+| Next block shape | G |
 | Next hotbar page | Wheel down |
 | Previous hotbar page | Wheel up |
 | Inventory | Tab |

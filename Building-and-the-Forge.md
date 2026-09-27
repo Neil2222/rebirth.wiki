@@ -3,7 +3,7 @@
 ## Building by hand
 
 Take a block from the hotbar (1–0, mouse wheel for more pages). Left click places it, right click takes it
-back, and R / T turn it. In survival mode a block costs ingots from your pockets. Removing it refunds them.
+back, R / T turn it and G switches its shape (armor blocks). In survival mode a block costs ingots from your pockets. Removing it refunds them.
 **F2** switches to creative mode (free building).
 
 Blocks that touch form a **grid**, which is either a *station* (anchored) or a *ship* (it flies). Look at a
@@ -22,6 +22,8 @@ The Forge is a hangar for designing without cost:
 - The **checklist** on the right shows what the design still needs. For example, a body needs a Control Core
   as its head and a thruster pointing down as its jetpack. A bot needs a Bot Core.
 - The **readout** shows mass, thrust per direction, power and cost.
+- Armor parts show a row of **shape** buttons (cube, slope, corner, inner corner, half, rounded, pillar); G steps
+  through them too.
 - **Mirror** builds both sides at once. **Paint** recolours blocks. Ctrl+Z undoes.
 - **Save** stores the design as a blueprint. **Use as my body** wears it. **Print (creative)** puts it in the
   world for free.

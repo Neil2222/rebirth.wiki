@@ -11,6 +11,14 @@ where the parts are shown by default.
 | Light Armor Block | Cheap, light building block for shapes and frames. | 60 Iron Ingot |  | 0.4 t |
 | Heavy Armor Block | Tough and heavy. For hulls that take knocks. | 400 Iron Ingot |  | 3.3 t |
 
+Both armor blocks come in seven **shapes**: cube, slope, corner, inner corner, half, rounded edge and pillar.
+Press **G** to switch shape (in the Forge, or with the block in your hand). A shape weighs and costs in
+proportion to how much of the cell it fills (a slope is half a cube), and it collides as its shape, so you
+can walk up a slope. Only a full side hides the face of the block next to it.
+
+Machines have their own silhouette (a solar panel on a post, round battery cells, a tank with a chimney, a
+lying drill tower...) but still take exactly one cell.
+
 ## Brain (Ship, Station, Body, Bot)
 
 | Block | What it does | Cost (by hand) | Numbers | Mass |

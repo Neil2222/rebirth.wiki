@@ -14,13 +14,14 @@ Rebirth is an early prototype: the whole loop is playable, but balance and art a
 | E | Healing planets (air, seas, soil); villages, requests and bond |
 | F | The Breach Lance, breaking the Box, the Tide Box; travel between Boxes, Starlight upgrades, generated Boxes |
 | G | Friendly threats: viruses and the circuit puzzle, Curator swarms, the Firewall |
+| H1 | Forge expansion: block shapes for armor, machines with their own silhouette, moving stations from the Nexus |
 | UX | Icon HUD and hotbar, inventory, hover cards, goal guide, production statistics, save slots, rebindable keys, graphics settings |
 
 ## Next ideas
 
 - **Balance pass:** pacing of healing and Resonance, early silicon, costs.
 - **More threat types** per kind of Box, and swarm conversations that tell a story.
-- **Forge expansion:** slopes and other shapes, more parts, player-made shapes.
+- **Forge expansion, part two:** glass, lamps, antennas, decorative parts, maybe hinges and rotors; later player-made shapes.
 - **People you can see:** little figures in the villages instead of just lights and houses.
 - **Graphics pass:** merged block meshes, planet level of detail, shader warm-up, sound and music.
 - Saved production statistics; more Box kinds.

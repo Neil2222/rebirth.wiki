@@ -20,6 +20,12 @@ Select a lit planet, pick a design (Drill Site, Air Maker, Water Works, Garden, 
 Firewall Post, Uplink Post, or your own station designs), and press **Send bots to build**. Bots bring the
 materials from Home as they come in. A waiting site tells you what it waits for.
 
+## Moving a station
+
+When a drill has dug out everything in reach, move the station. Select Home or a site, press **Move this
+station...**, click a lit planet or asteroid, check the hologram and press **Move ... here**. The station lifts
+off, flies over and lands in about 8 seconds, with its storage, routes and people. It is free.
+
 ## Routes
 
 - A finished site gets a route that brings its ingots home.
@@ -33,7 +39,7 @@ Stations explain what holds them back, for example:
 
 - low power;
 - full storage;
-- a drill that can't reach rock;
+- a drill that can't reach rock (move the station);
 - ingots piling up without a route;
 - a virus;
 - a swarm.
