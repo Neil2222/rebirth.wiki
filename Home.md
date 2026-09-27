@@ -1,6 +1,6 @@
-# Rebirth wiki
+# Rebirth: Break the Box — wiki
 
-Welcome, Custodian. This wiki is the player's guide and reference for **Rebirth**, a cosy retro-futuristic
+Welcome, Custodian. This wiki is the player's guide and reference for **Rebirth: Break the Box**, a cosy retro-futuristic
 planet-building and automation game. For the code side, see the repository's `README`, `CONTRIBUTING` and
 `AGENTS` files.
 

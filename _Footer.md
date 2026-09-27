@@ -1,1 +1,1 @@
-[Rebirth on GitHub](https://github.com/Neil2222/rebirth) · [Download](https://github.com/Neil2222/rebirth/releases/latest) · MIT license
+[Rebirth: Break the Box on GitHub](https://github.com/Neil2222/rebirth) · [Play on itch.io](https://neiltwo2.itch.io/rebirth) · [Download](https://github.com/Neil2222/rebirth/releases/latest) · MIT license
