@@ -4,6 +4,8 @@ Welcome, Custodian. This wiki is the player's guide and reference for **Rebirth*
 planet-building and automation game. For the code side, see the repository's `README`, `CONTRIBUTING` and
 `AGENTS` files.
 
+🎮 **Play it free on [itch.io](https://neiltwo2.itch.io/rebirth)** (Windows).
+
 ![The Nexus](https://raw.githubusercontent.com/Neil2222/rebirth/master/docs/screenshots/nexus.jpg)
 
 ## The story in short

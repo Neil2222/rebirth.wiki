@@ -2,7 +2,7 @@
 
 ## Install
 
-- **Windows:** download `Rebirth-windows.zip` from the
+- **Windows:** download `Rebirth-windows.zip` from [itch.io](https://neiltwo2.itch.io/rebirth) or the
   [latest release](https://github.com/Neil2222/rebirth/releases/latest), unzip everything, and run `Rebirth.exe`.
   Keep the `data_Rebirth_windows_x86_64` folder next to it. If Windows says it protected your PC, click
   **More info → Run anyway** (the game isn't signed).
