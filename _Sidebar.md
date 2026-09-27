@@ -5,6 +5,7 @@
 - [[Controls]]
 - [[Building and the Forge]]
 - [[Automation]]
+- [[Power]]
 - [[Bots]]
 - [[The Nexus]]
 - [[Healing Planets]]

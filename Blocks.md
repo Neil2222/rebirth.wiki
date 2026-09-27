@@ -40,6 +40,17 @@ lying drill tower...) but still take exactly one cell.
 | Battery | Stores power for when the sun isn't shining. Thrusters drink a lot of it. | 100 Iron Ingot, 40 Nickel Ingot, 20 Silicon Wafer | stores 3 MWh | 1.5 t |
 | Solar Panel | Makes power from the sun on its bright face. Point that face at the sky. | 60 Iron Ingot, 30 Silicon Wafer | makes up to 0.16 MW | 0.4 t |
 
+## Power plants (Station)
+
+| Block | What it does | Cost (by hand) | Numbers | Mass |
+|---|---|---|---|---|
+| Power Pylon | Joins this station's power with every station that has a pylon within 90 m (and stations without one). | 80 Iron Ingot, 10 Nickel Ingot | reach 90 m | 0.5 t |
+| Stone Burner | Burns stone into power, day and night. The network brings it stone from storage. | 200 Iron Ingot, 30 Nickel Ingot | makes 0.8 MW, eats up to 2 kg stone/s | 2.2 t |
+| Wind Turbine | Makes power from a planet's wind: nothing on a dead world, full power once the air is back. | 150 Iron Ingot, 30 Nickel Ingot, 10 Silicon Wafer | makes up to 0.6 MW × the planet's air | 0.9 t |
+| Geothermal Tap | Draws a planet's inner heat: lots of power, but only standing on a planet. Stronger in an Ember Box. | 700 Iron Ingot, 150 Nickel Ingot, 60 Silicon Wafer | makes 1.5 MW (2.25 MW in an Ember Box) | 4.0 t |
+
+See [[Power]] for how networks work.
+
 ## Storage & tubes (Ship, Station, Bot)
 
 | Block | What it does | Cost (by hand) | Numbers | Mass |

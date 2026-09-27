@@ -18,6 +18,11 @@ last column.
 | Breach Lance | Station | 12 | 6300 Iron Ingot, 680 Nickel Ingot, 940 Silicon Wafer | 15750 Iron Ingot, 1700 Nickel Ingot, 2350 Silicon Wafer |
 | Uplink Post | Station | 2 | 260 Iron Ingot, 30 Nickel Ingot, 80 Silicon Wafer | 650 Iron Ingot, 75 Nickel Ingot, 200 Silicon Wafer |
 | Firewall Post | Station | 6 | 640 Iron Ingot, 100 Nickel Ingot, 340 Silicon Wafer | 1600 Iron Ingot, 250 Nickel Ingot, 850 Silicon Wafer |
+| Solar Park | Station | 15 | 1000 Iron Ingot, 90 Nickel Ingot, 400 Silicon Wafer | 2500 Iron Ingot, 225 Nickel Ingot, 1000 Silicon Wafer |
+| Stone Plant | Station | 6 | 980 Iron Ingot, 150 Nickel Ingot, 20 Silicon Wafer | 2450 Iron Ingot, 375 Nickel Ingot, 50 Silicon Wafer |
+| Wind Farm | Station | 10 | 890 Iron Ingot, 100 Nickel Ingot, 30 Silicon Wafer | 2225 Iron Ingot, 250 Nickel Ingot, 75 Silicon Wafer |
+| Geothermal Plant | Station | 3 | 880 Iron Ingot, 200 Nickel Ingot, 80 Silicon Wafer | 2200 Iron Ingot, 500 Nickel Ingot, 200 Silicon Wafer |
+| Power Pylon | Station | 1 | 80 Iron Ingot, 10 Nickel Ingot | 200 Iron Ingot, 25 Nickel Ingot |
 | Worker Bot | Bot | 2 | 270 Iron Ingot, 20 Silicon Wafer | - |
 
 - **Drill Site:** a drill pointing down, a refinery on top, storage beside it, and a solar roof. The basic mine.
@@ -25,6 +30,9 @@ last column.
 - **Water Works:** a Hydrator with storage; ice arrives by bot route.
 - **Settlement Seed:** an incubator with a depot for village requests.
 - **Uplink Post / Firewall Post:** light up a planet / keep viruses out.
+- **Solar Park / Stone Plant / Wind Farm / Geothermal Plant:** power plants with a pylon. Set one down within 90 m
+  of your stations and they share its power. See [[Power]].
+- **Power Pylon:** a lone pylon, to carry power further than one cable reaches.
 - **Worker Bot:** a Bot Core on a cargo container.
 
 Make your own in the Forge: see [[Building and the Forge]].

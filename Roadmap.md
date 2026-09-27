@@ -15,6 +15,7 @@ Rebirth is an early prototype: the whole loop is playable, but balance and art a
 | F | The Breach Lance, breaking the Box, the Tide Box; travel between Boxes, Starlight upgrades, generated Boxes |
 | G | Friendly threats: viruses and the circuit puzzle, Curator swarms, the Firewall |
 | H1 | Forge expansion: block shapes for armor, machines with their own silhouette, moving stations from the Nexus |
+| H1b | Power network: pylons and cables, Stone Burner, Wind Turbine, Geothermal Tap, power plant presets |
 | UX | Icon HUD and hotbar, inventory, hover cards, goal guide, production statistics, save slots, rebindable keys, graphics settings |
 
 ## Next ideas
